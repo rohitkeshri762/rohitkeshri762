@@ -4,8 +4,6 @@ import {
   WHATSAPP_LINK,
   PHONE_TEL,
   PHONE_DISPLAY,
-  PHONE_TEL_2,
-  PHONE_DISPLAY_2,
   EMAIL_INFO,
   EMAIL_SALES,
   GST_NO,
@@ -90,13 +88,6 @@ export function SiteFooter() {
               >
                 <Phone className="h-4 w-4 text-saffron" />
                 {PHONE_DISPLAY}
-              </a>
-              <a
-                href={`tel:${PHONE_TEL_2}`}
-                className="flex items-center gap-3 text-sm text-background/80 transition-colors hover:text-saffron"
-              >
-                <Phone className="h-4 w-4 text-saffron" />
-                {PHONE_DISPLAY_2}
               </a>
               <a
                 href={WHATSAPP_LINK}

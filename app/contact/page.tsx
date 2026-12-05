@@ -6,8 +6,6 @@ import {
   WHATSAPP_LINK,
   PHONE_DISPLAY,
   PHONE_TEL,
-  PHONE_DISPLAY_2,
-  PHONE_TEL_2,
   EMAIL_INFO,
   EMAIL_SALES,
   OFFICE_LOCATION,
@@ -68,13 +66,6 @@ export default function ContactPage() {
                         className="font-serif text-lg text-foreground transition-colors hover:text-primary"
                       >
                         {PHONE_DISPLAY}
-                      </a>
-                      <a
-                        href={`tel:${PHONE_TEL_2}`}
-                        data-cursor="link"
-                        className="font-serif text-lg text-foreground transition-colors hover:text-primary"
-                      >
-                        {PHONE_DISPLAY_2}
                       </a>
                     </div>
                   </div>
